@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to top, #e0f7fa, #c1c8e4);
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+form {
+  margin: 20px auto;
+}
+
+input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #888;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #4285f4;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#weatherData, #forecastData {
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 12px;
+  display:flexbox;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.Forecast-day {
+  margin-top: 5px;
+}
